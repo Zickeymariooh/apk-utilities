@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111214">
+    <meta name="description" content="A Nexo cria sites rápidos, estratégicos e marcantes para pequenos negócios. Conheça projetos, serviços e peça seu orçamento.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Nexo Studio — Seu negócio merece ser visto">
+    <meta property="og:description" content="Sites bem pensados para pequenos negócios que querem crescer.">
+    <meta property="og:locale" content="pt_BR">
+    <title>Nexo Studio — Sites que aproximam negócios e pessoas</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23111214'/%3E%3Cpath d='M8 24V8h4v16zm7 0V12h4v12zm7 0V16h4v8z' fill='%234d7cff'/%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "Nexo Studio",
+        "description": "Criação de sites para pequenos negócios.",
+        "areaServed": "Brasil",
+        "serviceType": ["Criação de sites", "Design de interfaces", "SEO"]
+      }
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+    <header class="site-header">
+      <a class="wordmark" href="#inicio" aria-label="Nexo Studio — início">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        nexo<span class="wordmark-light">studio</span>
+      </a>
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a href="#projetos">Projetos</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#sobre">Sobre</a>
+      </nav>
+      <a class="header-cta" href="#contato">Vamos conversar <span aria-hidden="true">↗</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Abrir menu">
+        <span></span><span></span>
+      </button>
+    </header>
+
+    <main id="conteudo">
+      <section class="hero section-glow" id="inicio" data-glow="blue">
+        <canvas id="hero-canvas" aria-hidden="true"></canvas>
+        <div class="hero-grid" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="eyebrow"><span class="status-dot"></span> ESTÚDIO DIGITAL INDEPENDENTE</p>
+          <h1>Seu negócio<br>merece ser <span class="text-gradient">visto.</span></h1>
+          <p class="hero-copy">Criamos sites que transformam boas ideias em negócios impossíveis de ignorar.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projetos">Ver projetos <span aria-hidden="true">↘</span></a>
+            <a class="button button-quiet" href="#contato">Solicitar orçamento <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-note"><span class="scroll-line"></span> Feito para crescer com você</div>
+        </div>
+        <div class="hero-side-note" aria-hidden="true">DESIGN &nbsp;·&nbsp; ESTRATÉGIA &nbsp;·&nbsp; DESENVOLVIMENTO</div>
+        <div class="hero-coordinate" aria-hidden="true">01 / 04</div>
+      </section>
+
+      <section class="projects section-glow" id="projetos" data-glow="violet">
+        <div class="section-shell">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">01 — TRABALHO SELECIONADO</p>
+              <h2>Pequenos negócios.<br><span class="muted-heading">Grandes presenças.</span></h2>
+            </div>
+            <p class="section-intro">Cada projeto começa com uma conversa e termina com uma marca mais próxima das pessoas.</p>
+          </div>
+          <div class="project-grid">
+            <button class="project-card project-large" type="button" data-project="0" aria-label="Ver projeto Casa Amora">
+              <span class="project-art art-amora" aria-hidden="true">
+                <span class="mock-browser"><i></i><i></i><i></i><b>casaamora.com.br</b></span>
+                <span class="mock-amora-title">Feito com<br><em>tempo.</em></span>
+                <span class="mock-amora-jar"></span><span class="mock-amora-tag">feito à mão, com calma</span>
+              </span>
+              <span class="project-meta"><span><strong>Casa Amora</strong><small>Alimentos artesanais</small></span><span class="project-arrow">↗</span></span>
+            </button>
+            <button class="project-card" type="button" data-project="1" aria-label="Ver projeto Estúdio Vértice">
+              <span class="project-art art-vertice" aria-hidden="true">
+                <span class="mock-browser"><i></i><i></i><i></i><b>estudiovertice.com.br</b></span>
+                <span class="mock-vertice-mark">V</span><span class="mock-vertice-title">Movimento<br>é equilíbrio.</span>
+                <span class="mock-vertice-pill">AGENDE SUA AULA&nbsp; ↗</span>
+              </span>
+              <span class="project-meta"><span><strong>Estúdio Vértice</strong><small>Pilates & movimento</small></span><span class="project-arrow">↗</span></span>
+            </button>
+            <button class="project-card" type="button" data-project="2" aria-label="Ver projeto Botânica Café">
+              <span class="project-art art-botanica" aria-hidden="true">
+                <span class="mock-browser"><i></i><i></i><i></i><b>botanicacafe.com.br</b></span>
+                <span class="mock-botanica-sun">☼</span><span class="mock-botanica-title">Um respiro<br>no seu dia.</span>
+                <span class="mock-botanica-cup"></span>
+              </span>
+              <span class="project-meta"><span><strong>Botânica Café</strong><small>Café de bairro</small></span><span class="project-arrow">↗</span></span>
+            </button>
+            <button class="project-card" type="button" data-project="3" aria-label="Ver projeto Aurora Arquitetura">
+              <span class="project-art art-aurora" aria-hidden="true">
+                <span class="mock-browser"><i></i><i></i><i></i><b>auroraarquitetura.com.br</b></span>
+                <span class="mock-aurora-title">Espaços<br>para <em>viver.</em></span><span class="mock-aurora-room"></span>
+                <span class="mock-aurora-caption">ARQUITETURA RESIDENCIAL&nbsp; —&nbsp; 2026</span>
+              </span>
+              <span class="project-meta"><span><strong>Aurora Arquitetura</strong><small>Arquitetura residencial</small></span><span class="project-arrow">↗</span></span>
+            </button>
+            <button class="project-card" type="button" data-project="4" aria-label="Ver projeto Ateliê Linha">
+              <span class="project-art art-linha" aria-hidden="true">
+                <span class="mock-browser"><i></i><i></i><i></i><b>atelielinha.com.br</b></span>
+                <span class="mock-linha-title">Peças com<br>história.</span><span class="mock-linha-shape"></span>
+                <span class="mock-linha-caption">CERÂMICA AUTORAL · DESDE 2019</span>
+              </span>
+              <span class="project-meta"><span><strong>Ateliê Linha</strong><small>Cerâmica autoral</small></span><span class="project-arrow">↗</span></span>
+            </button>
+            <button class="project-card" type="button" data-project="5" aria-label="Ver projeto Raiz Orgânicos">
+              <span class="project-art art-raiz" aria-hidden="true">
+                <span class="mock-browser"><i></i><i></i><i></i><b>raizorganicos.com.br</b></span>
+                <span class="mock-raiz-sun"></span><span class="mock-raiz-title">Da terra<br>pra <em>mesa.</em></span>
+                <span class="mock-raiz-basket">RAIZ<br><small>CESTAS DA ESTAÇÃO</small></span>
+              </span>
+              <span class="project-meta"><span><strong>Raiz Orgânicos</strong><small>Feira & delivery local</small></span><span class="project-arrow">↗</span></span>
+            </button>
+          </div>
+          <p class="projects-hint"><span aria-hidden="true">✳</span> Clique em um projeto para explorar o case</p>
+        </div>
+      </section>
+
+      <section class="services section-glow" id="servicos" data-glow="cyan">
+        <div class="section-shell">
+          <div class="section-heading services-heading">
+            <div><p class="eyebrow">02 — O QUE FAZEMOS</p><h2>Do primeiro rascunho<br>ao <span class="text-gradient">próximo passo.</span></h2></div>
+            <p class="section-intro">Sem pacotes engessados. A gente entende o seu momento e constrói o que faz sentido agora.</p>
+          </div>
+          <div class="service-list">
+            <article class="service-row"><span class="service-number">01</span><div class="service-title"><h3>Sites sob medida</h3><p>Bonitos, rápidos e fáceis de usar em qualquer tela.</p></div><div class="service-tags"><span>Sites institucionais</span><span>Landing pages</span></div><span class="service-symbol" aria-hidden="true">↗</span></article>
+            <article class="service-row"><span class="service-number">02</span><div class="service-title"><h3>Identidade digital</h3><p>Uma presença consistente que tem a sua cara.</p></div><div class="service-tags"><span>Direção visual</span><span>UI & conteúdo</span></div><span class="service-symbol" aria-hidden="true">↗</span></article>
+            <article class="service-row"><span class="service-number">03</span><div class="service-title"><h3>SEO & performance</h3><p>Para ser encontrado e carregar sem espera.</p></div><div class="service-tags"><span>SEO essencial</span><span>Otimização</span></div><span class="service-symbol" aria-hidden="true">↗</span></article>
+            <article class="service-row"><span class="service-number">04</span><div class="service-title"><h3>Cuidado contínuo</h3><p>Seu site não para no dia em que vai ao ar.</p></div><div class="service-tags"><span>Suporte</span><span>Atualizações</span></div><span class="service-symbol" aria-hidden="true">↗</span></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="about section-glow" id="sobre" data-glow="blue">
+        <div class="section-shell about-layout">
+          <div class="about-statement"><p class="eyebrow">03 — NOSSO JEITO</p><h2>Internet grande.<br><span class="muted-heading">Relações próximas.</span></h2></div>
+          <div class="about-copy">
+            <p class="about-lead">Acreditamos que todo negócio bom merece um lugar bonito na internet.</p>
+            <p>Somos um estúdio pequeno por escolha. Isso significa conversa direta, atenção de verdade e um processo sem mistério — do primeiro oi ao site publicado.</p>
+            <div class="about-stats"><div><strong>100<span>%</span></strong><small>feito para você</small></div><div><strong>0</strong><small>templates genéricos</small></div><div><strong>1:1</strong><small>parceria de verdade</small></div></div>
+          </div>
+        </div>
+        <div class="orbit-orb" aria-hidden="true"><span></span><i></i></div>
+      </section>
+
+      <section class="testimonials section-glow" id="depoimentos" data-glow="violet">
+        <div class="section-shell">
+          <div class="section-heading testimonial-heading">
+            <div><p class="eyebrow">04 — QUEM JÁ FEZ</p><h2>Trabalho bom<br><span class="muted-heading">fala por si.</span></h2></div>
+            <span class="testimonial-counter">01 <span>/</span> 03</span>
+          </div>
+          <div class="testimonial-grid">
+            <figure class="quote-card"><span class="quote-mark">“</span><blockquote>Eu precisava de um site que tivesse o mesmo cuidado que coloco em cada receita. Eles entenderam de primeira.</blockquote><figcaption><span class="avatar avatar-one">MC</span><span><strong>Marina Costa</strong><small>Casa Amora</small></span></figcaption></figure>
+            <figure class="quote-card quote-featured"><span class="quote-mark">“</span><blockquote>O processo foi leve, organizado e o resultado superou o que eu imaginava. Hoje meus alunos encontram tudo por lá.</blockquote><figcaption><span class="avatar avatar-two">RL</span><span><strong>Rafael Lima</strong><small>Estúdio Vértice</small></span></figcaption></figure>
+            <figure class="quote-card"><span class="quote-mark">“</span><blockquote>Finalmente tenho uma presença online que parece comigo. E ainda ficou muito mais fácil receber pedidos.</blockquote><figcaption><span class="avatar avatar-three">BA</span><span><strong>Beatriz Alves</strong><small>Ateliê Linha</small></span></figcaption></figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact section-glow" id="contato" data-glow="cyan">
+        <div class="contact-orb" aria-hidden="true"></div>
+        <div class="section-shell contact-layout">
+          <div><p class="eyebrow"><span class="status-dot"></span> 05 — SUA VEZ</p><h2>Tem uma ideia?<br><span class="text-gradient">Vamos dar forma.</span></h2><p class="contact-copy">Conta pra gente o que você está imaginando. A primeira conversa é por nossa conta.</p></div>
+          <div class="contact-actions">
+            <a class="button button-primary button-large" href="https://wa.me/?text=Oi%2C%20Nexo!%20Quero%20conversar%20sobre%20um%20site." target="_blank" rel="noopener noreferrer">Chamar no WhatsApp <span aria-hidden="true">↗</span></a>
+            <a class="email-link" href="mailto:oi@nexostudio.com.br">ou escreva para oi@nexostudio.com.br</a>
+          </div>
+        </div>
+        <div class="contact-bottom section-shell"><span>PROJETOS ABERTOS PARA 2026/27</span><span>RESPONDEMOS EM ATÉ 1 DIA ÚTIL</span></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="wordmark" href="#inicio"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>nexo<span class="wordmark-light">studio</span></a>
+      <span class="footer-copy">Feito com intenção, no Brasil. © <span id="year">2026</span> Nexo Studio.</span>
+      <a class="back-top" href="#inicio">Voltar ao topo <span aria-hidden="true">↑</span></a>
+    </footer>
+
+    <dialog class="project-dialog" aria-labelledby="dialog-title">
+      <button class="dialog-close" type="button" aria-label="Fechar projeto">×</button>
+      <div class="dialog-art"></div>
+      <div class="dialog-content">
+        <p class="eyebrow dialog-category"></p>
+        <h2 id="dialog-title"></h2>
+        <p class="dialog-description"></p>
+        <div class="dialog-services"></div>
+        <a class="button button-primary dialog-link" href="#contato">Quero um projeto assim <span aria-hidden="true">↗</span></a>
+      </div>
+    </dialog>
+  </body>
+</html>
